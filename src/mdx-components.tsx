@@ -40,8 +40,9 @@ const defaultComponents: MDXComponents = {
       {children}
     </Link>
   ),
+  pre: ({ children }) => <pre style={{ maxWidth: "100%", overflowX: "auto" }}>{children}</pre>,
   table: ({ children }) => (
-    <div className="my-7 overflow-hidden rounded-xl border border-border bg-card">
+    <div className="my-7 max-w-full overflow-x-auto rounded-xl border border-border bg-card">
       <table className="w-full text-sm">{children}</table>
     </div>
   ),

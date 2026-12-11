@@ -35,7 +35,7 @@ export function AdBanner({ type, adKey, className }: { type: BannerType; adKey?:
   if (!adKey || adKey === "0" || !size) return null;
 
   return (
-    <div className={`flex justify-center ${className ?? ""}`} aria-label="advertisement">
+    <div className={`${size.w > 320 ? "hidden md:flex" : "flex"} justify-center ${className ?? ""}`} aria-label="advertisement">
       <iframe
         title={`ad-${type}`}
         srcDoc={srcDoc}
